@@ -1,0 +1,11 @@
+{
+  "shipments": [
+    {"id":"NX-20481","sender":"Aarav Technologies","receiver":"Mira Retail Group","origin":"Mumbai, MH","destination":"Pune, MH","status":"In Transit","priority":"Express","eta":"2026-11-28","driver":"Rohan Patil","vehicle":"MH 04 KX 2819","weight":"420 kg","progress":68,"image":"","pod":false},
+    {"id":"NX-20482","sender":"BluePeak Textiles","receiver":"Northstar Stores","origin":"Surat, GJ","destination":"Mumbai, MH","status":"Delivered","priority":"Standard","eta":"2026-11-26","driver":"Imran Shaikh","vehicle":"GJ 05 AB 4402","weight":"1.2 ton","progress":100,"image":"","pod":true},
+    {"id":"NX-20483","sender":"Vertex Components International Private Limited","receiver":"Orion Manufacturing","origin":"Nashik, MH","destination":"Bengaluru, KA","status":"Delayed","priority":"High","eta":"2026-11-29","driver":"Sanjay More","vehicle":"MH 15 QZ 9001","weight":"860 kg","progress":42,"image":"","pod":false},
+    {"id":"NX-20484","sender":"Kite & Co.","receiver":"Harbor Mart","origin":"Thane, MH","destination":"Goa, GA","status":"Pending","priority":"Standard","eta":"2026-11-30","driver":"Not assigned","vehicle":"—","weight":"210 kg","progress":8,"image":"","pod":false},
+    {"id":"NX-20485","sender":"Nova Pharma Distribution","receiver":"CityCare Pharmacy Network","origin":"Mumbai, MH","destination":"Hyderabad, TS","status":"In Transit","priority":"High","eta":"2026-11-29","driver":"Devendra Joshi","vehicle":"MH 02 PL 7110","weight":"540 kg","progress":76,"image":"","pod":false},
+    {"id":"NX-20486","sender":"","receiver":"Aster Home","origin":"Pune, MH","destination":"Kolhapur, MH","status":"Pending","priority":"Standard","eta":"2026-12-01","driver":"Not assigned","vehicle":"—","weight":"95 kg","progress":0,"image":"","pod":false}
+  ],
+  "users": []
+}
